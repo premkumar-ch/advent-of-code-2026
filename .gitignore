@@ -1,8 +1,7 @@
 # Compiled binaries
 *.exe
 *.out
-day01/day01
-
-# Advent of Code puzzle inputs
 **/input.txt
 *.in
+
+
